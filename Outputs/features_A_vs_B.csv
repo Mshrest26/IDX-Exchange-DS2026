@@ -1,0 +1,4 @@
+Feature Type,Features A,Features B
+Numeric,"LivingArea, BedroomsTotal, BathroomsTotalInteger, Latitude, Longitude, LotSizeSquareFeet, YearBuilt, Stories, GarageSpaces, city_median_price","Latitude, Longitude, LotSizeSquareFeet, Stories, GarageSpaces, city_median_price, Bed_Bath_Ratio, PropertyAge, zipcode_median_ppsf, LogLivingArea"
+Boolean,"NewConstructionYN, PoolPrivateYN, ViewYN, FireplaceYN","NewConstructionYN, PoolPrivateYN, ViewYN, FireplaceYN"
+Categorical,"PostalCode, CountyOrParish","PostalCode, CountyOrParish, SchoolDistrict"
